@@ -1,0 +1,19 @@
+# Compiled files
+*.pyc
+
+# Distributed files
+build/
+dist/
+
+# IDE Files
+.idea/
+
+# Tox files
+.tox/
+
+# Pypi files
+*.egg-info/
+
+# Coverage
+.coverage
+htmlcov/
